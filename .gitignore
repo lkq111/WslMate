@@ -1,0 +1,8 @@
+# 本机使用记录，不纳入版本管理
+recent_wsl_paths.txt
+
+# 构建产物
+bin/
+obj/
+*.exe
+*.pdb
